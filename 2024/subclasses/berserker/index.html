@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Path of the Berserker — Barbarian, D&amp;D 2024 — D20Hero</title>
+<meta name="description" content="Path of the Berserker, a Barbarian subclass in the 2024 rules. Rage as pure destruction." />
+<link rel="canonical" href="https://d20hero.online/2024/subclasses/berserker/" />
+<link rel="alternate" hreflang="ru" href="https://d20hero.ru/2024/subclasses/berserker/" />
+<link rel="alternate" hreflang="en" href="https://d20hero.online/2024/subclasses/berserker/" />
+<link rel="icon" type="image/png" href="/img/favicon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#14110f" />
+<script>// Used before first paint on both the app and generated reference pages.
+;(() => {
+  const key = 'd20hero:theme'
+  const root = document.documentElement
+  const system = window.matchMedia('(prefers-color-scheme: dark)')
+  let preference
+  function syncButtons() {
+    for (const button of document.querySelectorAll('[data-theme-toggle]')) {
+      button.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'))
+    }
+  }
+  document.addEventListener('DOMContentLoaded', syncButtons, { once: true })
+  function apply(value) {
+    preference = value === 'dark' || value === 'light' ? value : null
+    const theme = preference || (system.matches ? 'dark' : 'light')
+    root.dataset.theme = theme
+    syncButtons()
+    const meta = document.querySelector('meta[name="theme-color"]')
+    if (meta) meta.content = theme === 'dark' ? '#14110f' : '#f6f2ea'
+  }
+  function restore() {
+    try { apply(localStorage.getItem(key)) } catch { apply(preference) }
+  }
+  restore()
+  system.addListener(() => apply(preference))
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) restore()
+  })
+  window.addEventListener('pageshow', event => { if (event.persisted) restore() })
+  document.addEventListener('click', event => {
+    if (!event.target.closest?.('[data-theme-toggle]')) return
+    apply(root.dataset.theme === 'dark' ? 'light' : 'dark')
+    try { localStorage.setItem(key, preference) } catch { /* Storage is optional. */ }
+  })
+})()
+</script>
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="D20Hero" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="Path of the Berserker — Barbarian, D&amp;D 2024" />
+<meta property="og:description" content="Path of the Berserker, a Barbarian subclass in the 2024 rules. Rage as pure destruction." />
+<meta property="og:url" content="https://d20hero.online/2024/subclasses/berserker/" />
+<meta property="og:image" content="https://d20hero.online/og/2024/subclasses/berserker.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Path of the Berserker — D20Hero" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="stylesheet" href="/assets/index-C1XHcUC_.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"D20Hero","item":"https://d20hero.online/"},{"@type":"ListItem","position":2,"name":"2024 reference","item":"https://d20hero.online/2024/"},{"@type":"ListItem","position":3,"name":"Classes","item":"https://d20hero.online/2024/classes/"},{"@type":"ListItem","position":4,"name":"Barbarian","item":"https://d20hero.online/2024/classes/barbarian/"},{"@type":"ListItem","position":5,"name":"Path of the Berserker","item":"https://d20hero.online/2024/subclasses/berserker/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Path of the Berserker — Barbarian, D&D 2024","description":"Path of the Berserker, a Barbarian subclass in the 2024 rules. Rage as pure destruction.","url":"https://d20hero.online/2024/subclasses/berserker/","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://d20hero.online/#website","name":"D20Hero","url":"https://d20hero.online/","inLanguage":"en"},"about":{"@type":"Game","name":"Dungeons & Dragons","alternateName":["D&D","D&D 5e","DnD","D&D 2024"]}}</script>
+<script>
+window.d20MetrikaId=114095788;
+(function(clean){
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=114095788','ym');
+ym(114095788,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:'dataLayer',referrer:clean(document.referrer),url:clean(location.href),accurateTrackBounce:true,trackLinks:true});
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');
+  if(!a)return;
+  if(a.href==='https://www.rustore.ru/catalog/app/ru.d20hero.app')ym(114095788,'reachGoal','rustore_click');
+  if(a.matches('.public-home .cta[href="/?go=builder"]'))ym(114095788,'reachGoal','create_click',{source:'home'});
+},true);
+})(function metricUrl(href) {
+  if (!href) return "";
+  try {
+    const url2 = new URL(href);
+    if (url2.searchParams.has("feedback")) url2.searchParams.delete("feedback");
+    url2.hash = url2.hash.replace(/^#(verify|reset|share|s|contact)=.*$/, "#$1");
+    return url2.href;
+  } catch {
+    return "";
+  }
+});
+(function(){var K='d20:cookie-consent';try{if(localStorage.getItem(K))return}catch(x){}function show(){var b=document.createElement('div');b.className='cookie-notice no-print';b.setAttribute('role','region');b.setAttribute('aria-label','Cookies');b.innerHTML='<span>We use cookies. By clicking “Accept”, you agree to the processing of this data in accordance with the <a href="/privacy/">Privacy Policy</a>.</span><button type="button" class="btn btn-sm btn-primary">Accept</button>';b.querySelector('button').addEventListener('click',function(){try{localStorage.setItem(K,'accepted')}catch(x){}b.remove()});document.body.appendChild(b)}if(document.body)show();else document.addEventListener('DOMContentLoaded',show)})();
+</script>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+<script>(function(){if(window.HTMLScriptElement&&HTMLScriptElement.supports&&HTMLScriptElement.supports('speculationrules'))return;var done={},timer;function go(a){var u=a.href.split('#')[0];if(done[u]||a.origin!==location.origin||u===location.href.split('#')[0])return;done[u]=1;var l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.appendChild(l)}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;clearTimeout(timer);timer=setTimeout(function(){go(a)},80)});
+document.addEventListener('touchstart',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)go(a)},{passive:true})})()</script>
+</head>
+<body>
+<noscript><div><img src="https://mc.yandex.ru/watch/114095788" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+<div class="app ref-page">
+<header class="app-header">
+  <div class="app-header-start">
+    <a class="app-title" href="/" title="Home">
+      <img class="app-logo" src="/img/emblem.png" alt="" width="23" height="40" />
+      <strong class="app-wordmark">D20Hero</strong>
+    </a>
+  </div>
+  <nav class="main-nav" aria-label="Site sections">
+    <a href="/">Home</a>
+    <a href="/?go=builder">Builder</a>
+    <a href="/2014/" aria-current="page" data-ref-home>Reference</a>
+  </nav>
+  <div class="app-header-end"><button type="button" class="theme-toggle" data-theme-toggle="" aria-label="Dark theme" aria-pressed="false" title="Switch theme"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><g class="theme-sun"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"></path></g><path class="theme-moon" d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"></path></svg></button></div>
+</header>
+<script>(function(){try{var k='d20hero:reference-edition',m=location.pathname.match(/^\/(2014|2024)\//);if(m)localStorage.setItem(k,m[1]);var e=localStorage.getItem(k)==='2024'?'2024':'2014',f=function(){document.querySelectorAll('a[data-ref-home]').forEach(function(a){a.href='/'+e+'/'})};f();document.addEventListener('DOMContentLoaded',f)}catch(x){}})()</script>
+<div class="ref-page-grid">
+<aside class="ref-map" data-src="/refmap.json?v=aaaf21b7dd" aria-label="Reference map">
+<div class="ref-map-head"><strong>Reference map</strong><button type="button" class="ref-map-close" aria-label="Close the map">×</button></div>
+<input type="search" class="ref-map-search" placeholder="Find in the map" aria-label="Find in the reference map" />
+<ul class="ref-map-tree"><li><a href="/2014/">2014 reference</a><ul><li><a href="/2014/#character">Character</a></li><li><a href="/2014/#magic">Magic</a></li><li><a href="/2014/#equipment">Equipment</a></li><li><a href="/2014/#rules">Playing the game</a></li><li><a href="/2014/#worlds">Worlds and lore</a></li><li><a href="/2014/#more">More</a></li></ul></li><li><a href="/2024/">2024 reference</a><ul><li><a href="/2024/#character">Character</a></li><li><a href="/2024/#magic">Magic</a></li><li><a href="/2024/#equipment">Equipment</a></li><li><a href="/2024/#rules">Playing the game</a></li><li><a href="/2024/#worlds">Worlds and lore</a></li><li><a href="/2024/#more">More</a></li></ul></li><li><a href="/compare/">2014 vs 2024</a><ul><li><a href="/alignment/">Alignment</a></li><li><a href="/compare/artificer/">Artificer</a></li><li><a href="/compare/barbarian/">Barbarian</a></li><li><a href="/compare/bard/">Bard</a></li><li><a href="/compare/cleric/">Cleric</a></li><li><a href="/compare/druid/">Druid</a></li><li><a href="/fiends/">Fiend patrons</a></li><li><a href="/compare/fighter/">Fighter</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/languages/">Languages</a></li><li><a href="/compare/monk/">Monk</a></li><li><a href="/compare/paladin/">Paladin</a></li><li><a href="/compare/ranger/">Ranger</a></li><li><a href="/religion/">Religion</a></li><li><a href="/compare/rogue/">Rogue</a></li><li><a href="/compare/sorcerer/">Sorcerer</a></li><li><a href="/compare/warlock/">Warlock</a></li><li><a href="/compare/wizard/">Wizard</a></li></ul></li><li><a href="/worlds/">Worlds of D&amp;D</a><ul><li><a href="/houses-of-eberron/">Dragonmarked Houses</a></li><li><a href="/factions/">Factions</a></li><li><a href="/faerun/">Faerûn</a></li><li><a href="/gods-of-theros/">Gods of Theros</a></li><li><a href="/guilds/">Guilds</a></li><li><a href="/magical-factions/">Magical factions</a></li><li><a href="/orders-of-krynn/">Orders of Krynn</a></li><li><a href="/planes/">Planes of existence</a></li><li><a href="/ravenloft/">Ravenloft</a></li><li><a href="/strixhaven/">Strixhaven</a></li></ul></li><li><a href="/mobile/">Play on your phone</a></li></ul>
+</aside>
+<div class="ref-map-backdrop"></div>
+<main class="ref-main">
+<button type="button" class="btn btn-sm ref-map-toggle">☰ Reference map</button>
+<div class="ref-main-top"><nav class="ref-crumbs" aria-label="Breadcrumbs"><span><a href="/">D20Hero</a></span><span><span class="ref-crumb-sep"> / </span><a href="/2024/">2024 reference</a></span><span><span class="ref-crumb-sep"> / </span><a href="/2024/classes/">Classes</a></span><span><span class="ref-crumb-sep"> / </span><a href="/2024/classes/barbarian/">Barbarian</a></span><span><span class="ref-crumb-sep"> / </span><span>Path of the Berserker</span></span></nav><nav class="ref-editions" aria-label="Rules edition"><a href="/2014/subclasses/berserker/">2014 rules</a><a href="/2024/subclasses/berserker/" aria-current="page">2024 rules</a><a class="site-language" href="https://d20hero.ru/2024/subclasses/berserker/" lang="ru" hreflang="ru" aria-label="RU — Open the Russian website">RU</a></nav></div>
+<article class="panel ref-article"><h1>Path of the Berserker</h1><div class="fighter-guide"><p class="fighter-sources">Player’s Handbook</p><div class="fighter-controls" id="class-filters"><label data-control="" hidden="">Barbarian Subclass<span class="fighter-select"><select data-fighter-pick="" data-current="/2024/subclasses/berserker/"><option value="/2024/classes/barbarian/" data-guide="">No subclass</option><option value="/2024/subclasses/berserker/" data-guide="" selected="">Path of the Berserker</option><option value="/2024/subclasses/wild-heart/" data-guide="">Path of the Wild Heart</option><option value="/2024/subclasses/world-tree/" data-guide="">Path of the World Tree</option><option value="/2024/subclasses/zealot/" data-guide="">Path of the Zealot</option></select></span></label><label data-control="" hidden="">Class level<span class="fighter-select"><select data-fighter-level=""><option value="1">Up to level 1</option><option value="2">Up to level 2</option><option value="3">Up to level 3</option><option value="4">Up to level 4</option><option value="5">Up to level 5</option><option value="6">Up to level 6</option><option value="7">Up to level 7</option><option value="8">Up to level 8</option><option value="9">Up to level 9</option><option value="10">Up to level 10</option><option value="11">Up to level 11</option><option value="12">Up to level 12</option><option value="13">Up to level 13</option><option value="14">Up to level 14</option><option value="15">Up to level 15</option><option value="16">Up to level 16</option><option value="17">Up to level 17</option><option value="18">Up to level 18</option><option value="19">Up to level 19</option><option value="20" selected="">All levels</option></select></span></label><label hidden="" class="fighter-only"><input type="checkbox" data-fighter-mode="3"/> Subclass only</label></div></div><p class="ref-lead">A subclass of the <a href="/2024/classes/barbarian/">Barbarian</a> class (barbarian subclass), D&amp;D 2024. Chosen at level 3. Rage as pure destruction. The Berserker turns combat into a storm and doesn&#x27;t stop while still standing.</p><p class="ref-cta"><a class="btn btn-primary btn-lg" href="/?start=2024&amp;subclass=berserker">Create a character: Barbarian — Path of the Berserker</a></p><div class="fighter-guide"><nav class="fighter-jumps"><a href="#fighter-progression">Progression</a><a href="#fighter-features">Features</a></nav><div data-base=""><h2>Creating a character</h2><table class="fighter-params"><tbody><tr><th scope="row">Hit Die</th><td><div>1d12</div></td></tr><tr><th scope="row">HP at level 1</th><td><div>12 + Constitution modifier</div></td></tr><tr><th scope="row">Each later level</th><td><div>1d12 or 7, plus your Constitution modifier</div></td></tr><tr><th scope="row">Primary abilities</th><td><div>Strength</div></td></tr><tr><th scope="row">Saving throws</th><td><div>Strength, Constitution</div></td></tr><tr><th scope="row">Skills</th><td><div>2 of your choice: Animal Handling, Athletics, Intimidation, Nature, Perception, Survival</div></td></tr><tr><th scope="row">Armor</th><td><div>Light armor, Medium armor, Shields</div></td></tr><tr><th scope="row">Weapons</th><td><div>Simple weapons, Martial weapons</div></td></tr><tr><th scope="row">Tools</th><td><div>none</div></td></tr><tr><th scope="row">Spells</th><td><div>none</div></td></tr><tr><th scope="row">Subclass</th><td><div>Barbarian Subclass, from level 3</div></td></tr><tr><th scope="row"><a href="/2024/multiclassing/">Multiclassing</a></th><td><div>Strength 13</div></td></tr></tbody></table><details><summary>Starting equipment</summary><ul><li>Greataxe, Handaxe (4), Explorer&#x27;s Pack, 15 GP</li><li>75 GP instead of equipment</li></ul></details></div><h2 id="fighter-progression">Level progression</h2><p class="muted">Proficiency assumes a single-class character. Values appear at the levels where they change.<span class="fighter-mark"> ✦ Path of the Berserker</span></p><table class="fighter-grid class-levels"><thead><tr><th>Lvl</th><th>Prof.</th><th>Features</th></tr></thead><tbody><tr data-level="1" data-no-sub=""><th scope="row">1</th><td>+2</td><td><div data-base=""><a href="#f-ярость">Rage</a></div><div data-base=""><a href="#f-защита-без-доспехов">Unarmored Defense</a></div><div data-base=""><a href="#f-мастерство-оружия">Weapon Mastery</a></div><div class="muted class-stat" data-base="">Rage · 2 uses, damage +2</div></td></tr><tr data-level="2" data-no-sub=""><th scope="row">2</th><td>+2</td><td><div data-base=""><a href="#f-чувство-опасности">Danger Sense</a></div><div data-base=""><a href="#f-безрассудная-атака">Reckless Attack</a></div></td></tr><tr data-level="3"><th scope="row">3</th><td>+2</td><td><div data-base=""><a href="#f-первобытный-путь">Barbarian Subclass</a></div><div data-base=""><a href="#f-первобытное-знание">Primal Knowledge</a></div><div><a class="fighter-mark" href="#f-бешенство">✦ Frenzy</a></div><div class="muted class-stat" data-base="">Rage · 3 uses, damage +2</div></td></tr><tr data-level="4" data-no-sub=""><th scope="row">4</th><td>+2</td><td><div data-base=""><a href="#f-повышение-характеристик">Ability Score Improvement</a></div></td></tr><tr data-level="5" data-no-sub=""><th scope="row">5</th><td>+3</td><td><div data-base=""><a href="#f-дополнительная-атака">Extra Attack</a></div><div data-base=""><a href="#f-быстрое-передвижение">Fast Movement</a></div></td></tr><tr data-level="6"><th scope="row">6</th><td>+3</td><td><div><a class="fighter-mark" href="#f-бездумная-ярость">✦ Mindless Rage</a></div><div class="muted class-stat" data-base="">Rage · 4 uses, damage +2</div></td></tr><tr data-level="7" data-no-sub=""><th scope="row">7</th><td>+3</td><td><div data-base=""><a href="#f-звериное-чутье">Feral Instinct</a></div><div data-base=""><a href="#f-инстинктивный-рывок">Instinctive Pounce</a></div></td></tr><tr data-level="8" data-no-sub=""><th scope="row">8</th><td>+3</td><td><div data-base=""><a href="#f-повышение-характеристик">Ability Score Improvement</a></div></td></tr><tr data-level="9" data-no-sub=""><th scope="row">9</th><td>+4</td><td><div data-base=""><a href="#f-жестокий-удар">Brutal Strike</a></div><div class="muted class-stat" data-base="">Rage · 4 uses, damage +3</div></td></tr><tr data-level="10"><th scope="row">10</th><td>+4</td><td><div><a class="fighter-mark" href="#f-ответный-удар">✦ Retaliation</a></div></td></tr><tr data-level="11" data-no-sub=""><th scope="row">11</th><td>+4</td><td><div data-base=""><a href="#f-неумолимая-ярость">Relentless Rage</a></div></td></tr><tr data-level="12" data-no-sub=""><th scope="row">12</th><td>+4</td><td><div data-base=""><a href="#f-повышение-характеристик">Ability Score Improvement</a></div><div class="muted class-stat" data-base="">Rage · 5 uses, damage +3</div></td></tr><tr data-level="13" data-no-sub=""><th scope="row">13</th><td>+5</td><td><div data-base=""><a href="#f-улучшенный-жестокий-удар">Improved Brutal Strike</a></div></td></tr><tr data-level="14"><th scope="row">14</th><td>+5</td><td><div><a class="fighter-mark" href="#f-пугающее-присутствие">✦ Intimidating Presence</a></div></td></tr><tr data-level="15" data-no-sub=""><th scope="row">15</th><td>+5</td><td><div data-base=""><a href="#f-неутихающая-ярость">Persistent Rage</a></div></td></tr><tr data-level="16" data-no-sub=""><th scope="row">16</th><td>+5</td><td><div data-base=""><a href="#f-повышение-характеристик">Ability Score Improvement</a></div><div class="muted class-stat" data-base="">Rage · 5 uses, damage +4</div></td></tr><tr data-level="17" data-no-sub=""><th scope="row">17</th><td>+6</td><td><div data-base=""><a href="#f-улучшенный-жестокий-удар-2">Improved Brutal Strike</a></div><div class="muted class-stat" data-base="">Rage · 6 uses, damage +4</div></td></tr><tr data-level="18" data-no-sub=""><th scope="row">18</th><td>+6</td><td><div data-base=""><a href="#f-несокрушимая-мощь">Indomitable Might</a></div></td></tr><tr data-level="19" data-no-sub=""><th scope="row">19</th><td>+6</td><td><div data-base=""><a href="#f-эпический-дар">Epic Boon</a></div></td></tr><tr data-level="20" data-no-sub=""><th scope="row">20</th><td>+6</td><td><div data-base=""><a href="#f-первобытный-чемпион">Primal Champion</a></div></td></tr></tbody></table><h2 id="fighter-features">Features</h2><section class="fighter-entry" data-level="1" data-base="" id="f-ярость"><h3>Rage <small>(level 1)</small></h3><p>Enter Rage while not wearing Heavy Armor. Gain Advantage on Strength checks and saves, Resistance to Bludgeoning, Piercing and Slashing damage, and a bonus to damage with Strength-based weapon attacks and Unarmed Strikes. You cannot cast spells or maintain Concentration.</p><table class="fighter-params"><tbody><tr><th scope="row">Type</th><td><div>Bonus action</div></td></tr><tr><th scope="row">Duration</th><td><div>Up to 10 minutes with extensions</div></td></tr><tr><th scope="row">Cost</th><td><div>Spend 1 use to enter Rage. Maintaining that Rage costs no further uses.</div></td></tr><tr><th scope="row">Uses</th><td><div><div class="class-ranges"><div data-from="1" data-to="2"><span class="fighter-scale"><span>Levels 1–2</span> <span>–</span> <strong>2 uses</strong></span></div><div data-from="3" data-to="5"><span class="fighter-scale"><span>Levels 3–5</span> <span>–</span> <strong>3 uses</strong></span></div><div data-from="6" data-to="11"><span class="fighter-scale"><span>Levels 6–11</span> <span>–</span> <strong>4 uses</strong></span></div><div data-from="12" data-to="16"><span class="fighter-scale"><span>Levels 12–16</span> <span>–</span> <strong>5 uses</strong></span></div><div data-from="17" data-to="20"><span class="fighter-scale"><span>Levels 17–20</span> <span>–</span> <strong>6 uses</strong></span></div></div></div></td></tr><tr><th scope="row">Recharge</th><td><div>Regain 1 expended use on a Short Rest or all expended uses on a Long Rest.</div></td></tr><tr><th scope="row">Damage bonus</th><td><div><div class="class-ranges"><div data-from="1" data-to="8"><span class="fighter-scale"><span>Levels 1–8</span> <span>–</span> <strong>+2</strong></span></div><div data-from="9" data-to="15"><span class="fighter-scale"><span>Levels 9–15</span> <span>–</span> <strong>+3</strong></span></div><div data-from="16" data-to="20"><span class="fighter-scale"><span>Levels 16–20</span> <span>–</span> <strong>+4</strong></span></div></div></div></td></tr></tbody></table><p class="fighter-example"><em>Example: At level 1, spend 1 of your 2 uses. With Strength 16, roll 1d20 + 3 for Strength + 2 for proficiency to attack with a greataxe. On a hit, roll 1d12 + 3 for Strength + 2 for Rage for Slashing damage.</em></p><div class="fighter-notes"><strong>Notes:</strong><ul><li>Resistance halves damage of the listed types, rounded down. For example, 9 Slashing damage becomes 4 damage.</li><li>Before level 15, Rage lasts until the end of your next turn. Extend it through the end of your next turn by making an attack roll against an enemy, forcing an enemy to save or using a Bonus Action. Heavy Armor or Incapacitation ends Rage. From level 15 it lasts 10 minutes without extensions and ends early on falling Unconscious or donning Heavy Armor.</li></ul></div></section><section class="fighter-entry" data-level="1" data-base="" id="f-защита-без-доспехов"><h3>Unarmored Defense <small>(level 1)</small></h3><p>While you aren&#x27;t wearing armor, your AC equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield.</p></section><section class="fighter-entry" data-level="1" data-base="" id="f-мастерство-оружия"><h3>Weapon Mastery <small>(level 1)</small></h3><p>Choose two kinds of Simple or Martial Melee weapons to use their mastery properties. You know three kinds at Barbarian level 4 and four at level 10. After a Long Rest you can replace one choice.</p></section><section class="fighter-entry" data-level="2" data-base="" id="f-чувство-опасности"><h3>Danger Sense <small>(level 2)</small></h3><p>You have Advantage on Dexterity saving throws unless you have the Incapacitated condition.</p></section><section class="fighter-entry" data-level="2" data-base="" id="f-безрассудная-атака"><h3>Reckless Attack <small>(level 2)</small></h3><p>Decide on your first attack roll of your turn. Until the start of your next turn, you have Advantage on Strength-based attack rolls, and attack rolls against you have Advantage.</p><table class="fighter-params"><tbody><tr><th scope="row">Type</th><td><div>No separate action</div></td></tr></tbody></table></section><section class="fighter-entry" data-level="3" data-base="" id="f-первобытный-путь"><span id="f-умение-первобытного-пути"></span><span id="f-умение-первобытного-пути-2"></span><span id="f-умение-первобытного-пути-3"></span><h3 id="fighter-arch">Barbarian Subclass <small>(level 3)</small></h3><div class="fighter-controls" id="fighter-lower"><label data-control="" hidden="">Barbarian Subclass<span class="fighter-select"><select data-fighter-pick="" data-current="/2024/subclasses/berserker/"><option value="/2024/classes/barbarian/" data-guide="">No subclass</option><option value="/2024/subclasses/berserker/" data-guide="" selected="">Path of the Berserker</option><option value="/2024/subclasses/wild-heart/" data-guide="">Path of the Wild Heart</option><option value="/2024/subclasses/world-tree/" data-guide="">Path of the World Tree</option><option value="/2024/subclasses/zealot/" data-guide="">Path of the Zealot</option></select></span></label></div><p data-subclass-description="">Rage as pure destruction. The Berserker turns combat into a storm and doesn&#x27;t stop while still standing.</p><p>You choose a primal path that shapes how your rage develops.</p></section><section class="fighter-entry" data-level="3" data-base="" id="f-первобытное-знание"><h3>Primal Knowledge <small>(level 3)</small></h3><p>Gain proficiency in one more Barbarian skill. During Rage you can use Strength for Acrobatics, Intimidation, Perception, Stealth and Survival checks. These then benefit from Rage’s Advantage on Strength checks.</p></section><section class="fighter-entry" data-level="3" id="f-бешенство"><h3><span class="fighter-mark">✦ </span>Frenzy <small>(level 3)</small></h3><p>When you use Reckless Attack during Rage, add damage to your first hit with a Strength-based attack on your turn. Roll a number of d6s equal to your Rage Damage bonus. The damage type matches the weapon or Unarmed Strike.</p><table class="fighter-params"><tbody><tr><th scope="row">Type</th><td><div>No separate action</div></td></tr><tr><th scope="row">Extra damage</th><td><div><span class="fighter-scale"><span>Levels 3–8</span> <span>-</span> <strong>2d6</strong></span></div><div><span class="fighter-scale"><span>Levels 9–15</span> <span>-</span> <strong>3d6</strong></span></div><div><span class="fighter-scale"><span>Levels 16–20</span> <span>-</span> <strong>4d6</strong></span></div></td></tr></tbody></table><p class="fighter-example"><em>Example: At level 5, use Reckless Attack during Rage. If both Strength attacks hit on your turn, add 2d6 only to the first hit.</em></p></section><section class="fighter-entry" data-level="4" data-base="" id="f-повышение-характеристик"><h3>Ability Score Improvement <small>(level 4)</small></h3><p>Choose the Ability Score Improvement feat or another feat you qualify for.</p><table class="fighter-params"><tbody><tr><th scope="row">Improvement levels</th><td><div>4, 8, 12, 16</div></td></tr><tr><th scope="row">Maximum ability score</th><td><div>20</div></td></tr></tbody></table><a href="/2024/feats/">All feats</a></section><section class="fighter-entry" data-level="5" data-base="" id="f-дополнительная-атака"><h3>Extra Attack <small>(level 5)</small></h3><p>When you take the Attack action on your turn, you can attack twice instead of once.</p><table class="fighter-params"><tbody><tr><th scope="row">Type</th><td><div>Attack action on your turn</div></td></tr></tbody></table></section><section class="fighter-entry" data-level="5" data-base="" id="f-быстрое-передвижение"><h3>Fast Movement <small>(level 5)</small></h3><p>Your speed increases by 10 feet while you aren&#x27;t wearing heavy armor.</p></section><section class="fighter-entry" data-level="6" id="f-бездумная-ярость"><h3><span class="fighter-mark">✦ </span>Mindless Rage <small>(level 6)</small></h3><p>While raging, you have Immunity to the Charmed and Frightened conditions; when you enter your Rage, you end them on yourself.</p></section><section class="fighter-entry" data-level="7" data-base="" id="f-звериное-чутье"><h3>Feral Instinct <small>(level 7)</small></h3><p>You have Advantage on Initiative rolls.</p></section><section class="fighter-entry" data-level="7" data-base="" id="f-инстинктивный-рывок"><h3>Instinctive Pounce <small>(level 7)</small></h3><p>As part of the Bonus Action you use to enter Rage, you can move up to half your Speed.</p></section><section class="fighter-entry" data-level="9" data-base="" id="f-жестокий-удар"><h3>Brutal Strike <small>(level 9)</small></h3><p>When you use Reckless Attack, give up Advantage on one Strength-based attack roll on your turn that has no Disadvantage. On a hit deal 1d10 extra damage of the same type and choose one effect. Push the target 15 feet away and optionally follow straight toward it up to half your Speed without provoking Opportunity Attacks. Alternatively, reduce its Speed by 15 feet until the start of your next turn. The reductions do not stack.</p></section><section class="fighter-entry" data-level="10" id="f-ответный-удар"><h3><span class="fighter-mark">✦ </span>Retaliation <small>(level 10)</small></h3><p>When a creature within 5 feet deals damage to you, use your Reaction to make a melee weapon attack or an Unarmed Strike against it.</p></section><section class="fighter-entry" data-level="11" data-base="" id="f-неумолимая-ярость"><h3>Relentless Rage <small>(level 11)</small></h3><p>When you drop to 0 HP while raging without dying outright, you can make a Constitution save. On a success, your HP become twice your Barbarian level. Start at DC 10 and increase it by 5 for each subsequent attempt. A Short or Long Rest resets it to 10.</p></section><section class="fighter-entry" data-level="13" data-base="" id="f-улучшенный-жестокий-удар"><h3>Improved Brutal Strike <small>(level 13)</small></h3><p>You gain two more options. One gives the target Disadvantage on its next save and prevents its Opportunity Attacks until the start of your next turn. The other gives +5 to the next attack roll by another creature against the target before the start of your next turn. Only one such bonus can apply to a roll.</p></section><section class="fighter-entry" data-level="14" id="f-пугающее-присутствие"><h3><span class="fighter-mark">✦ </span>Intimidating Presence <small>(level 14)</small></h3><p>As a Bonus Action choose creatures in a 30-foot Emanation originating from you. Each makes a Wisdom saving throw against DC 8 + your Strength modifier + your Proficiency Bonus. On failure it is Frightened for 1 minute. It repeats the save at the end of each of its turns, ending the effect on itself on a success. You have one use per Long Rest. Spend one use of Rage to restore it early, no action required.</p><table class="fighter-params"><tbody><tr><th scope="row">Type</th><td><div>Bonus action</div></td></tr></tbody></table></section><section class="fighter-entry" data-level="15" data-base="" id="f-неутихающая-ярость"><h3>Persistent Rage <small>(level 15)</small></h3><p>When you roll Initiative, you can regain all spent Rage uses once per Long Rest. Rage lasts 10 minutes without extensions and ends early if you fall Unconscious or don Heavy Armor.</p></section><section class="fighter-entry" data-level="17" data-base="" id="f-улучшенный-жестокий-удар-2"><h3>Improved Brutal Strike <small>(level 17)</small></h3><p>Brutal Strike now deals 2d10 extra damage. You can apply two different Brutal Strike effects to the same hit.</p></section><section class="fighter-entry" data-level="18" data-base="" id="f-несокрушимая-мощь"><h3>Indomitable Might <small>(level 18)</small></h3><p>If your Strength check or Strength saving throw total is below your Strength score, you may use the score instead.</p></section><section class="fighter-entry" data-level="19" data-base="" id="f-эпический-дар"><h3>Epic Boon <small>(level 19)</small></h3><p>Choose an Epic Boon feat or another feat for which you qualify.</p><p class="ref-choices"><strong>Epic Boons:</strong> <span><a href="/2024/feats/boon-of-combat-prowess/">Boon of Combat Prowess</a></span><span>, <a href="/2024/feats/boon-of-dimensional-travel/">Boon of Dimensional Travel</a></span><span>, <a href="/2024/feats/boon-of-energy-resistance/">Boon of Energy Resistance</a></span><span>, <a href="/2024/feats/boon-of-fate/">Boon of Fate</a></span><span>, <a href="/2024/feats/boon-of-fortitude/">Boon of Fortitude</a></span><span>, <a href="/2024/feats/boon-of-irresistible-offense/">Boon of Irresistible Offense</a></span><span>, <a href="/2024/feats/boon-of-recovery/">Boon of Recovery</a></span><span>, <a href="/2024/feats/boon-of-skill/">Boon of Skill</a></span><span>, <a href="/2024/feats/boon-of-speed/">Boon of Speed</a></span><span>, <a href="/2024/feats/boon-of-the-night-spirit/">Boon of the Night Spirit</a></span><span>, <a href="/2024/feats/boon-of-spell-recall/">Boon of Spell Recall</a></span><span>, <a href="/2024/feats/boon-of-truesight/">Boon of Truesight</a></span><span>, <a href="/2024/feats/boon-of-bloodshed/">Boon of Bloodshed</a></span><span>, <a href="/2024/feats/boon-of-the-furious-storm/">Boon of the Furious Storm</a></span><span>, <a href="/2024/feats/boon-of-the-soul-drinker/">Boon of the Soul Drinker</a></span><span>, <a href="/2024/feats/boon-of-the-bright-sun/">Boon of the Bright Sun</a></span><span>, <a href="/2024/feats/boon-of-terror/">Boon of Terror</a></span><span>, <a href="/2024/feats/boon-of-revelry/">Boon of Revelry</a></span><span>, <a href="/2024/feats/boon-of-poison-mastery/">Boon of Poison Mastery</a></span><span>, <a href="/2024/feats/boon-of-fortunes-favor/">Boon of Fortune’s Favor</a></span><span>, <a href="/2024/feats/boon-of-exquisite-radiance/">Boon of Exquisite Radiance</a></span><span>, <a href="/2024/feats/boon-of-fluid-forms/">Boon of Fluid Forms</a></span><span>, <a href="/2024/feats/boon-of-desperate-resilience/">Boon of Desperate Resilience</a></span><span>, <a href="/2024/feats/boon-of-communication/">Boon of Communication</a></span><span>, <a href="/2024/feats/boon-of-bountiful-health/">Boon of Bountiful Health</a></span><span>, <a href="/2024/feats/boon-of-siberys/">Boon of Siberys</a></span><span>, <a href="/2024/feats/boon-of-erupting-spellpower/">Boon of Erupting Spellpower</a></span><span>, <a href="/2024/feats/boon-of-the-iron-mind/">Boon of the Iron Mind</a></span><span>, <a href="/2024/feats/boon-of-magic-school-mastery/">Boon of Magic School Mastery</a></span><span>, <a href="/2024/feats/boon-of-blazing-dawn/">Boon of Blazing Dawn</a></span><span>, <a href="/2024/feats/boon-of-looming-shadows/">Boon of Looming Shadows</a></span><span>, <a href="/2024/feats/boon-of-misty-escape/">Boon of Misty Escape</a></span>.</p></section><section class="fighter-entry" data-level="20" data-base="" id="f-первобытный-чемпион"><h3>Primal Champion <small>(level 20)</small></h3><p>Your Strength and Constitution increase by 4, and their maximum becomes 25.</p></section><a class="class-return" href="#class-filters">↑ Back to level selection</a><script>(function(){
+ const root=document.currentScript.closest('article');
+ const all=s=>root.querySelectorAll(s);
+ const level=root.querySelector('[data-fighter-level]');
+ const mode=root.querySelector('[data-fighter-mode]');
+ const choices=all('[data-fighter-pick]');
+ function update(){
+   const max=Number(level.value);
+   if(mode) {
+     mode.disabled=max<Number(mode.dataset.fighterMode);
+     mode.closest('label').hidden=mode.disabled;
+     if(mode.disabled) mode.checked=false;
+   }
+   const only=mode && mode.checked;
+   all('.class-ranges [data-from]').forEach(e=>{
+     e.hidden=max!==20 && (max<Number(e.dataset.from) || max>Number(e.dataset.to));
+   });
+   all('[data-optional-level]').forEach(e=>e.hidden=Number(e.dataset.optionalLevel)>max);
+   all('[data-optional-features]').forEach(e=>e.hidden=!e.querySelector('[data-optional-level]:not([hidden])'));
+   all('.fighter-guide [data-base]').forEach(e=>e.hidden=!!only);
+   const jump=root.querySelector('[data-spell-jump]');
+   if(jump)jump.hidden=Number(root.querySelector('#class-spells').dataset.level)>max || !!(only && jump.hasAttribute('data-base'));
+   all('.fighter-guide [data-level]').forEach(e=>e.hidden=Number(e.dataset.level)>max || !!(only && (e.hasAttribute('data-base') || e.hasAttribute('data-no-sub'))));
+
+   all('[data-subclass-extras]').forEach(e=>{
+     e.hidden=!!mode && mode.disabled;
+     e.querySelectorAll('[data-spell-group]').forEach(group=>group.hidden=!group.querySelector('.class-spell-list li:not([hidden])'));
+   });
+ }
+ function reset(){
+   choices.forEach(s=>s.value=s.dataset.current);
+   update();
+ }
+ choices.forEach(s=>s.addEventListener('change',()=>{
+   choices.forEach(other=>other.value=s.value);
+   location.assign(s.value+(s.closest('#fighter-lower') && s.selectedOptions[0].hasAttribute('data-guide')?'#fighter-arch':''));
+ }));
+ level.addEventListener('change',update);
+ if(mode) mode.addEventListener('change',update);
+ window.addEventListener('pageshow',reset);
+ all('[data-control]').forEach(e=>e.hidden=false);
+ reset();
+})() </script></div><div class="fighter-guide" data-subclass-extras=""></div><div class="fighter-guide"><div data-base=""></div></div><h2>Other subclasses: Barbarian</h2><ul class="ref-cards"><li><a href="/2024/subclasses/wild-heart/"><strong>Path of the Wild Heart</strong></a></li><li><a href="/2024/subclasses/world-tree/"><strong>Path of the World Tree</strong></a></li><li><a href="/2024/subclasses/zealot/"><strong>Path of the Zealot</strong></a></li></ul><p class="ref-other-edition">The Path of the Berserker subclass in the 2014 rules: <a href="/2014/subclasses/berserker/">open</a></p></article>
+<div class="ref-share" data-url="https://d20hero.online/2024/subclasses/berserker/"><span class="faint">Share:</span>
+<a class="btn btn-sm" data-share="x" href="https://x.com/intent/post?url=https%3A%2F%2Fd20hero.online%2F2024%2Fsubclasses%2Fberserker%2F&amp;text=Path%20of%20the%20Berserker%20%E2%80%94%20Barbarian%2C%20D%26D%202024%20%E2%80%94%20D20Hero" target="_blank" rel="noopener nofollow">X</a>
+<a class="btn btn-sm" data-share="telegram" href="https://t.me/share/url?url=https%3A%2F%2Fd20hero.online%2F2024%2Fsubclasses%2Fberserker%2F&amp;text=Path%20of%20the%20Berserker%20%E2%80%94%20Barbarian%2C%20D%26D%202024%20%E2%80%94%20D20Hero" target="_blank" rel="noopener nofollow">Telegram</a>
+<button type="button" class="btn btn-sm" data-share="copy" hidden>Copy link</button></div>
+<script>(function(){var box=document.currentScript.previousElementSibling,copy=box.querySelector('[data-share=copy]');function goal(n){try{if(window.d20MetrikaId&&window.ym)ym(window.d20MetrikaId,'reachGoal','reference_shared',{network:n})}catch(x){}}box.addEventListener('click',function(e){var a=e.target.closest('[data-share]');if(a&&a!==copy)goal(a.getAttribute('data-share'))});if(navigator.clipboard&&copy){copy.hidden=false;copy.addEventListener('click',function(){navigator.clipboard.writeText(box.getAttribute('data-url')).then(function(){copy.textContent='Link copied';setTimeout(function(){copy.textContent='Copy link'},2000)},function(){});goal('copy')})}})()</script>
+</main>
+</div>
+<footer class="app-footer">
+  <span>© 2026 D20Hero</span>
+  <span><a href="/2014/" data-ref-home>Game reference</a> · <a href="/compare/">2014 vs 2024 rules</a> · <a href="/mobile/">Play on your phone</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="https://t.me/d20hero">Telegram</a> · <a href="https://www.rustore.ru/catalog/app/ru.d20hero.app">RuStore</a></span>
+  <button type="button" class="btn footer-feedback" data-feedback="/2024/subclasses/berserker/">Contact us</button>
+</footer>
+<script>(function bindFeedbackButtons(key) {
+  document.querySelectorAll("button[data-feedback]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const page2 = button.getAttribute("data-feedback") || "/";
+      let target = "/#contact";
+      try {
+        sessionStorage.setItem(key, page2);
+      } catch {
+        target += "=" + encodeURIComponent(page2);
+      }
+      location.assign(target);
+    });
+  });
+})("d20hero:feedback-page")</script>
+<script>(function(){
+var box=document.querySelector('.ref-map');if(!box)return;
+var tree=box.querySelector('.ref-map-tree'),input=box.querySelector('.ref-map-search'),here=location.pathname;
+function setOpen(v){document.documentElement.classList.toggle('ref-map-open',v)}
+document.addEventListener('click',function(e){var t=e.target;if(t.closest('.ref-map-toggle')){setOpen(true);return}if(t.closest('.ref-map-close')||t.classList.contains('ref-map-backdrop'))setOpen(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setOpen(false)});
+function el(tag,cls){var x=document.createElement(tag);if(cls)x.className=cls;return x}
+function link(n){var a=el('a');a.href=n[1];a.textContent=n[0];return a}
+function build(n){var li=el('li');if(!n[2]){li.appendChild(link(n));return li}
+var d=el('details'),s=el('summary');s.textContent=n[0];d.appendChild(s);var ul=el('ul'),own=el('li'),a=link(n);a.textContent='Overview: '+n[0];own.appendChild(a);ul.appendChild(own);n[2].forEach(function(c){ul.appendChild(build(c))});d.appendChild(ul);li.appendChild(d);return li}
+var current=null;
+function mark(){var best=null,len=0;tree.querySelectorAll('a').forEach(function(a){var h=a.getAttribute('href');if(h.indexOf('#')>=0)return;if(h===here){best=a;len=1e9}else if(here.indexOf(h)===0&&h.length>len){best=a;len=h.length}});
+if(!best)return;best.setAttribute('aria-current','page');current=best;openTo(best)}
+function openTo(a){for(var p=a.parentElement;p&&p!==tree;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true}
+function center(){if(!current)return;var r=current.getBoundingClientRect(),b=tree.getBoundingClientRect();tree.scrollTop+=r.top-b.top-b.height/2}
+function show(map){var ul=document.createDocumentFragment();map.forEach(function(n){ul.appendChild(build(n))});tree.textContent='';tree.appendChild(ul);mark();center();box.classList.add('is-ready')}
+var src=box.getAttribute('data-src'),key='d20:refmap',cached=null;
+try{var c=JSON.parse(localStorage.getItem(key)||'null');if(c&&c.src===src)cached=c.map}catch(x){}
+if(cached)show(cached);else fetch(src).then(function(r){return r.json()}).then(function(map){show(map);try{localStorage.setItem(key,JSON.stringify({src:src,map:map}))}catch(x){}}).catch(function(){});
+if(input)input.addEventListener('input',function(){var q=input.value.trim().toLowerCase();
+function walk(li){var a=li.querySelector('a'),own=!q||a.textContent.toLowerCase().indexOf(q)>=0,kids=li.querySelectorAll(':scope>details>ul>li'),any=false;
+kids.forEach(function(k){if(walk(k))any=true});var d=li.querySelector(':scope>details');if(d&&q)d.open=any;var show=own||any;li.hidden=!show;return show}
+tree.querySelectorAll(':scope>li').forEach(walk);
+if(!q){tree.querySelectorAll('details').forEach(function(d){d.open=false});if(current)openTo(current)}});
+document.addEventListener('click',function(e){var a=e.target.closest('.ref-map a');if(a&&a.getAttribute('href').indexOf('#')>=0&&a.pathname===location.pathname)setOpen(false)});
+})()</script>
+<script>(function rememberCard(key) {
+  function remember() {
+    try {
+      const paths = JSON.parse(localStorage.getItem(key) || "[]");
+      const path = location.pathname;
+      const name2 = document.querySelector(".ref-crumbs > span:last-child > span:last-child")?.textContent;
+      if (!name2) return;
+      const previous = Array.isArray(paths) ? paths.filter((p) => (p?.path ?? p) !== path) : [];
+      localStorage.setItem(key, JSON.stringify([{ path, name: name2 }, ...previous.slice(0, 4)]));
+    } catch {
+    }
+  }
+  window.addEventListener("pageshow", remember);
+})("d20hero:recent:en")</script>
+</div>
+</body>
+</html>
